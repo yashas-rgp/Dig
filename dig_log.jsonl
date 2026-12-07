@@ -55,3 +55,7 @@
 {"ts": "2026-12-07T14:00:27.726600+00:00", "height": 979161, "hash": "000000000000000000013ee03ad927b985e2b8470da7fb538481271741fbaf1d", "satling": 3256, "species": "Slime", "vein": "Robo", "motherlode": false, "ore": 10}
 {"ts": "2026-12-07T14:00:29.276410+00:00", "height": 979162, "hash": "0000000000000000000120875135850597427af043b6f67d2cccaf449a1da8e9", "satling": 3256, "species": "Slime", "vein": "Ghost", "motherlode": false, "ore": 10}
 {"ts": "2026-12-07T14:00:31.003831+00:00", "height": 979163, "hash": "000000000000000000014ed7cf0190ce1b2f72540b38a99e265834837c69fbd0", "satling": 3256, "species": "Slime", "vein": "Ghost", "motherlode": false, "ore": 10}
+{"ts": "2026-12-07T15:14:01.956356+00:00", "height": 979164, "hash": "00000000000000000001efbe71cffeb0b63a31eeb54d24aa22b9c098cfd54fbc", "satling": 3256, "species": "Slime", "vein": "Shadow", "motherlode": false, "ore": 10}
+{"ts": "2026-12-07T15:14:13.998397+00:00", "height": 979165, "hash": "000000000000000000001bb014178f7e2ea0b02ae6ead6c3458e89ce1e8a87b3", "satling": 3256, "species": "Slime", "vein": "Crystal", "motherlode": false, "ore": 10}
+{"ts": "2026-12-07T15:14:56.215333+00:00", "height": 979166, "hash": "00000000000000000001caca750992d2d170dbbf3d48f80001146bf497499596", "satling": 3256, "species": "Slime", "vein": "Shadow", "motherlode": false, "ore": 10}
+{"ts": "2026-12-07T15:14:58.249212+00:00", "height": 979167, "hash": "00000000000000000001ab21b892cc0b869b85d595865b0f6d75fafbc5637192", "satling": 3256, "species": "Slime", "vein": "Robo", "motherlode": false, "ore": 10}
