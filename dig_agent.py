@@ -7,8 +7,6 @@ import requests
 
 WALLET = "bc1pw3cdzp2uaun5wtucfxc3kc25z23kvf5mh7xkx0tas6rmsv58l5dqxeyae3"
 
-# Satling #3256 (Slime)
-# Bddel "held_since": 0 ila bghiti t7dd block height li wssel fih l-Satling l-wallet
 SATLINGS = [
     {"number": 3256, "species": "Slime", "held_since": 979031},
 ]
@@ -23,6 +21,7 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 
 STATE_FILE = "dig_state.json"
 LOG_FILE = "dig_log.jsonl"
+RESULTS_TXT_FILE = "dig_results.txt"
 
 
 def send_telegram(text: str):
@@ -77,7 +76,7 @@ def get_block_hash(height: int) -> str:
     return api_get(f"/block-height/{height}").lower()
 
 
-def compute_vein_and_base(block_hash: str) -> tuple[str, bool, int]:
+def compute_vein_and_base(block_hash: str) -> tuple[str, bool, int, int]:
     last_40 = block_hash[-40:]
     is_motherlode = bool(re.search(r"0{4,}", last_40))
 
@@ -101,10 +100,15 @@ def compute_vein_and_base(block_hash: str) -> tuple[str, bool, int]:
             vein = "Ghost"
 
     base_find = (int(block_hash[8:16], 16) % 90) + 10
-    return vein, is_motherlode, base_find
+    mult = 1
+    if is_motherlode:
+        mult *= 5
+    elif vein == "Slime":
+        mult *= 2
+    return vein, is_motherlode, base_find, mult
 
 
-def compute_ore(satling_species: str, vein: str, is_motherlode: bool, base: int) -> int:
+def compute_ore(satling_species: str, vein: str, is_motherlode: bool, base: int) -> tuple[int, int]:
     mult = 1
     if satling_species == "Golden":
         mult *= 10
@@ -112,7 +116,7 @@ def compute_ore(satling_species: str, vein: str, is_motherlode: bool, base: int)
         mult *= 5
     elif satling_species == vein:
         mult *= 2
-    return base * mult
+    return base * mult, mult
 
 
 def submit_form(
@@ -140,9 +144,41 @@ def submit_form(
         return False
 
 
+def append_result_txt(
+    ts_utc: str,
+    height: int,
+    block_hash: str,
+    satling_num: int,
+    species: str,
+    vein: str,
+    is_motherlode: bool,
+    base: int,
+    mult: int,
+    ore: int,
+    daily_ore: int,
+    daily_digs: int,
+    submitted: bool,
+):
+    status_label = "SUBMITTED" if submitted else "PENDING_RETRY"
+    match_label = "MOTHERLODE (x5)" if is_motherlode else ("VEIN MATCH (x2)" if species == vein else "NO MATCH (x1)")
+    entry = (
+        "========================================\n"
+        f"Time (UTC) : {ts_utc}\n"
+        f"Block      : #{height}\n"
+        f"Hash       : {block_hash}\n"
+        f"Satling    : #{satling_num} ({species})\n"
+        f"Vein       : {vein} | {match_label}\n"
+        f"Calculation: base {base} x {mult} = {ore} ore\n"
+        f"Result     : +{ore} ore | Form: {status_label}\n"
+        f"Today Total: {daily_ore} ore ({daily_digs} digs)\n"
+    )
+    with open(RESULTS_TXT_FILE, "a", encoding="utf-8") as tf:
+        tf.write(entry)
+
+
 def process_block(height: int, state: dict):
     block_hash = get_block_hash(height)
-    vein, is_motherlode, base = compute_vein_and_base(block_hash)
+    vein, is_motherlode, base, _ = compute_vein_and_base(block_hash)
     print(
         f"Block #{height} | Hash: {block_hash[:16]}... | "
         f"Vein: {vein} | Motherlode: {is_motherlode} | Base: {base}"
@@ -154,19 +190,37 @@ def process_block(height: int, state: dict):
         held_since = s["held_since"]
 
         if height < held_since:
+            print(f"  -> Skip Satling #{num}: block #{height} < held_since #{held_since}")
             continue
 
         dig_key = f"{height}:{num}"
         if dig_key in state["dug_keys"]:
             continue
 
-        ore = compute_ore(species, vein, is_motherlode, base)
+        ore, mult = compute_ore(species, vein, is_motherlode, base)
         ok = submit_form(height, block_hash, num, species, vein, ore)
+        ts_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
 
         if ok:
             state["dug_keys"].append(dig_key)
             state["daily_ore"] += ore
             state["daily_digs"] += 1
+
+            append_result_txt(
+                ts_utc=ts_utc,
+                height=height,
+                block_hash=block_hash,
+                satling_num=num,
+                species=species,
+                vein=vein,
+                is_motherlode=is_motherlode,
+                base=base,
+                mult=mult,
+                ore=ore,
+                daily_ore=state["daily_ore"],
+                daily_digs=state["daily_digs"],
+                submitted=True,
+            )
 
             record = {
                 "ts": datetime.now(timezone.utc).isoformat(),
@@ -230,4 +284,4 @@ def run_once():
 
 if __name__ == "__main__":
     run_once()
-  
+    
