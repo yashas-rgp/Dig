@@ -1,9 +1,12 @@
 {
-  "last_processed_height": 979107,
+  "last_processed_height": 979110,
   "dug_keys": [
-    "979107:3256"
+    "979107:3256",
+    "979108:3256",
+    "979109:3256",
+    "979110:3256"
   ],
   "current_day": "2026-12-07",
-  "daily_ore": 10,
-  "daily_digs": 1
+  "daily_ore": 50,
+  "daily_digs": 4
 }
