@@ -10,7 +10,7 @@ WALLET = "bc1pw3cdzp2uaun5wtucfxc3kc25z23kvf5mh7xkx0tas6rmsv58l5dqxeyae3"
 # Satling #3256 (Slime)
 # Bddel "held_since": 0 ila bghiti t7dd block height li wssel fih l-Satling l-wallet
 SATLINGS = [
-    {"number": 3256, "species": "Slime", "held_since": 0},
+    {"number": 3256, "species": "Slime", "held_since": 979031},
 ]
 
 FORM_RESPONSE_URL = (
