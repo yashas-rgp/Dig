@@ -25028,3 +25028,642 @@ Vein       : Magma | NO MATCH (x1)
 Calculation: base 10 x 1 = 10 ore
 Result     : +10 ore | Form: SUBMITTED
 Today Total: 980 ore (91 digs)
+========================================
+Time (UTC) : 2026-12-28 21:30:46
+Block      : #981994
+Hash       : 00000000000000000000737aa92de1450be82d500706ab6c63e5bba944b67c47
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 990 ore (92 digs)
+========================================
+Time (UTC) : 2026-12-28 21:32:08
+Block      : #981995
+Hash       : 0000000000000000000232c7504b8737c7307da06058e62b1b4aaba046098735
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1000 ore (93 digs)
+========================================
+Time (UTC) : 2026-12-28 21:33:29
+Block      : #981996
+Hash       : 00000000000000000000550605fcd4f54e55284af0a1e309bc8a2421bc34a2a6
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1010 ore (94 digs)
+========================================
+Time (UTC) : 2026-12-28 21:34:51
+Block      : #981997
+Hash       : 00000000000000000000fb2d1834879da66c1036c2581004ff6f01fc63d49c44
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1020 ore (95 digs)
+========================================
+Time (UTC) : 2026-12-28 21:36:13
+Block      : #981998
+Hash       : 00000000000000000002114007ccd935449bb264d0eb31e12499c06921f83c45
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1040 ore (96 digs)
+========================================
+Time (UTC) : 2026-12-28 21:37:35
+Block      : #981999
+Hash       : 00000000000000000001b6965b699f8d69c8b9905bc1ed3f23f25695a86baa61
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1060 ore (97 digs)
+========================================
+Time (UTC) : 2026-12-28 21:38:57
+Block      : #982000
+Hash       : 00000000000000000000dea3e0668461cba49229f0f2a1fe75e15c04b7c7ad70
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1070 ore (98 digs)
+========================================
+Time (UTC) : 2026-12-28 21:40:19
+Block      : #982001
+Hash       : 00000000000000000000a3685d685f2b2339a2757e2cd7f4673e44d9c2f776e2
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1080 ore (99 digs)
+========================================
+Time (UTC) : 2026-12-28 21:41:40
+Block      : #982002
+Hash       : 000000000000000000021e637cdca0241dc748ebd86a6ac3bf53431e0ed22c08
+Satling    : #3256 (Slime)
+Vein       : Ghost | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1090 ore (100 digs)
+========================================
+Time (UTC) : 2026-12-28 21:43:02
+Block      : #982003
+Hash       : 000000000000000000015afd43428bc6a0167c673fdd7f4ed6f002b760f38b1c
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1100 ore (101 digs)
+========================================
+Time (UTC) : 2026-12-28 21:44:24
+Block      : #982004
+Hash       : 0000000000000000000004c2a04351c45cb968c7795f887d5f9ca5b335df94df
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1110 ore (102 digs)
+========================================
+Time (UTC) : 2026-12-28 21:45:46
+Block      : #982005
+Hash       : 00000000000000000001dfc5bfbcfa87080d145adc35c579ca10a22eacb65390
+Satling    : #3256 (Slime)
+Vein       : Ghost | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1120 ore (103 digs)
+========================================
+Time (UTC) : 2026-12-28 21:47:08
+Block      : #982006
+Hash       : 000000000000000000015b4726d08159bf35feff0e4d5df15046ff3aafbdc127
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1130 ore (104 digs)
+========================================
+Time (UTC) : 2026-12-28 21:48:29
+Block      : #982007
+Hash       : 00000000000000000000e8b0ba8b0059dc9203d3126076db35338196e804b60a
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1140 ore (105 digs)
+========================================
+Time (UTC) : 2026-12-28 21:49:51
+Block      : #982008
+Hash       : 00000000000000000001a4618bd9f51c046b94726653cdf4b0c1a4c486590dbc
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1150 ore (106 digs)
+========================================
+Time (UTC) : 2026-12-28 21:51:13
+Block      : #982009
+Hash       : 000000000000000000007a03d00b36f8713c7df3b23409fe638ff2a9fab83d18
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1170 ore (107 digs)
+========================================
+Time (UTC) : 2026-12-28 21:52:35
+Block      : #982010
+Hash       : 00000000000000000001b3b39a700e9380e2932a0adc68ac308e0fa389091fc0
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1190 ore (108 digs)
+========================================
+Time (UTC) : 2026-12-28 21:53:57
+Block      : #982011
+Hash       : 000000000000000000005de9a61171ffe66d361e76b57fb4495535be12e38ef7
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1210 ore (109 digs)
+========================================
+Time (UTC) : 2026-12-28 21:55:18
+Block      : #982012
+Hash       : 0000000000000000000122ba8769b6080908fbca0fc56a3f72dc0591e6637a38
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1220 ore (110 digs)
+========================================
+Time (UTC) : 2026-12-28 21:56:40
+Block      : #982013
+Hash       : 00000000000000000000806ac43097af1824129ff93d6ff1bb6a9ab2dd756253
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1230 ore (111 digs)
+========================================
+Time (UTC) : 2026-12-28 21:58:02
+Block      : #982014
+Hash       : 00000000000000000001b76d867782cd848c7bd21c7322eb1e229e883d2f93e3
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1240 ore (112 digs)
+========================================
+Time (UTC) : 2026-12-28 21:59:24
+Block      : #982015
+Hash       : 00000000000000000001051b69770ade19c6f807ed7cf8d36f862fd91556c60b
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1250 ore (113 digs)
+========================================
+Time (UTC) : 2026-12-28 22:00:46
+Block      : #982016
+Hash       : 00000000000000000000695b0907895e527fe30d788070e196addd60cdc4a73b
+Satling    : #3256 (Slime)
+Vein       : Ghost | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1260 ore (114 digs)
+========================================
+Time (UTC) : 2026-12-28 22:02:08
+Block      : #982017
+Hash       : 00000000000000000000ec387e47c6d13b833bdd9e07aceb4a6b744af9e2bc0b
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1270 ore (115 digs)
+========================================
+Time (UTC) : 2026-12-28 22:03:30
+Block      : #982018
+Hash       : 00000000000000000000f7a1bc8f9254f02f55dc184000cef9ecfe0ad544f7bc
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1280 ore (116 digs)
+========================================
+Time (UTC) : 2026-12-28 22:04:51
+Block      : #982019
+Hash       : 000000000000000000019fb36d690c47f20a0710b37fd8c4716902f4b636e4d4
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1290 ore (117 digs)
+========================================
+Time (UTC) : 2026-12-28 22:06:13
+Block      : #982020
+Hash       : 000000000000000000008627028e439071d034b2bebea65e1b2375b878d74d81
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1310 ore (118 digs)
+========================================
+Time (UTC) : 2026-12-28 22:07:35
+Block      : #982021
+Hash       : 00000000000000000001960ce8ac5e9af82392945403836ac1f3d8cc66dd57b2
+Satling    : #3256 (Slime)
+Vein       : Ghost | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1320 ore (119 digs)
+========================================
+Time (UTC) : 2026-12-28 22:08:57
+Block      : #982022
+Hash       : 00000000000000000001185fb8380059834dfed4da794e7972bfaaef41ad6364
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1330 ore (120 digs)
+========================================
+Time (UTC) : 2026-12-28 22:10:19
+Block      : #982023
+Hash       : 00000000000000000000ec426df2ab5de6e71cff4b291048647e36cef93a5994
+Satling    : #3256 (Slime)
+Vein       : Ghost | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1340 ore (121 digs)
+========================================
+Time (UTC) : 2026-12-28 22:11:40
+Block      : #982024
+Hash       : 00000000000000000001ff5d71f407a767dfa01f70510833b41d9c4f493725cf
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1350 ore (122 digs)
+========================================
+Time (UTC) : 2026-12-28 22:13:02
+Block      : #982025
+Hash       : 00000000000000000002195439d208f3cf88cdfee95e953f5a3effcf245a4be8
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1370 ore (123 digs)
+========================================
+Time (UTC) : 2026-12-28 22:14:24
+Block      : #982026
+Hash       : 0000000000000000000050035fb9bb5c7a6a99b8a48bea24be13000d7ab0f310
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1380 ore (124 digs)
+========================================
+Time (UTC) : 2026-12-28 22:15:46
+Block      : #982027
+Hash       : 00000000000000000000a3260453fefd759847499b5db36435d62f58b89d2df0
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1390 ore (125 digs)
+========================================
+Time (UTC) : 2026-12-28 22:17:08
+Block      : #982028
+Hash       : 00000000000000000000473b59b53a84a0af3b9c2cd13f868adda949b5842086
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1400 ore (126 digs)
+========================================
+Time (UTC) : 2026-12-28 22:18:29
+Block      : #982029
+Hash       : 00000000000000000000ad9bea0f3b9f7c20afc0abae8eb1f3100f69ec5ea786
+Satling    : #3256 (Slime)
+Vein       : Ghost | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1410 ore (127 digs)
+========================================
+Time (UTC) : 2026-12-28 22:19:51
+Block      : #982030
+Hash       : 000000000000000000013c0ac494bd4a7485e45dbee0aacf0e9e47cd6190bf52
+Satling    : #3256 (Slime)
+Vein       : Robo | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1420 ore (128 digs)
+========================================
+Time (UTC) : 2026-12-28 22:21:13
+Block      : #982031
+Hash       : 000000000000000000013cfd9ab43cbdfb9aa8e878e3eb61ce3639063f4a320b
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1430 ore (129 digs)
+========================================
+Time (UTC) : 2026-12-28 22:22:35
+Block      : #982032
+Hash       : 000000000000000000016365832d1ec5b839559f022b48f7d7a6624184efe2c7
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1440 ore (130 digs)
+========================================
+Time (UTC) : 2026-12-28 22:23:57
+Block      : #982033
+Hash       : 000000000000000000013a3d445805f4f18804929181ae3819b45a984d60e07e
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1450 ore (131 digs)
+========================================
+Time (UTC) : 2026-12-28 22:25:19
+Block      : #982034
+Hash       : 00000000000000000000ad1d921642b2576f5049bbbc638ed49756fd626ffd7b
+Satling    : #3256 (Slime)
+Vein       : Robo | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1460 ore (132 digs)
+========================================
+Time (UTC) : 2026-12-28 22:26:40
+Block      : #982035
+Hash       : 00000000000000000001c48b0ca1c1c150d0fdee02ba69737c725eba85b48037
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1470 ore (133 digs)
+========================================
+Time (UTC) : 2026-12-28 22:28:02
+Block      : #982036
+Hash       : 000000000000000000009e61dbe6af40af0539e619e847bd48e861c9ee9f3720
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1480 ore (134 digs)
+========================================
+Time (UTC) : 2026-12-28 22:29:24
+Block      : #982037
+Hash       : 0000000000000000000081803d0b9de2d9e2dd4b981c393e74f876c061ef0316
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1500 ore (135 digs)
+========================================
+Time (UTC) : 2026-12-28 22:30:46
+Block      : #982038
+Hash       : 0000000000000000000144816b1fc921f329c4b39ce0a247b5342bb52c0715b7
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1510 ore (136 digs)
+========================================
+Time (UTC) : 2026-12-28 22:32:08
+Block      : #982039
+Hash       : 000000000000000000022007a3d84af8eed5c8663d0ae18e727d4319c4bbc689
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1530 ore (137 digs)
+========================================
+Time (UTC) : 2026-12-28 22:33:29
+Block      : #982040
+Hash       : 00000000000000000000b68f931864ab279dcba6260feac94d50870de71b9d43
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1540 ore (138 digs)
+========================================
+Time (UTC) : 2026-12-28 22:34:51
+Block      : #982041
+Hash       : 0000000000000000000180d5db2e80435dfdd810908d5df195fcf106bae05a10
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1550 ore (139 digs)
+========================================
+Time (UTC) : 2026-12-28 22:36:13
+Block      : #982042
+Hash       : 000000000000000000022f21a91ac82dca264c487dde411436de87359e954d0d
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1560 ore (140 digs)
+========================================
+Time (UTC) : 2026-12-28 22:37:05
+Block      : #982043
+Hash       : 00000000000000000001a5811131f7d6c6d6a92e04af4229cac79011fc58092c
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1570 ore (141 digs)
+========================================
+Time (UTC) : 2026-12-28 22:37:07
+Block      : #982044
+Hash       : 00000000000000000001d57cf9071b8bb26ae481bb256de352f0b40f00a289ac
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1580 ore (142 digs)
+========================================
+Time (UTC) : 2026-12-28 22:37:09
+Block      : #982045
+Hash       : 0000000000000000000125bbbb7594ce7adceea6c5c883279551ff212d2da461
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1590 ore (143 digs)
+========================================
+Time (UTC) : 2026-12-28 22:38:31
+Block      : #982046
+Hash       : 000000000000000000011720d1d84dd2f5f7b71cca8ee54248e68ae2ceba3e1f
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1600 ore (144 digs)
+========================================
+Time (UTC) : 2026-12-28 22:39:53
+Block      : #982047
+Hash       : 00000000000000000000fca76d51dcf0513a71391b2cbc73dc22058a184c218b
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1610 ore (145 digs)
+========================================
+Time (UTC) : 2026-12-28 22:41:15
+Block      : #982048
+Hash       : 00000000000000000000330fec7e282ca5ae25cbd599e2992f90b1d55945b6b5
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1620 ore (146 digs)
+========================================
+Time (UTC) : 2026-12-28 22:42:36
+Block      : #982049
+Hash       : 00000000000000000001e91ad33578f37e052be00727bbe67b122e335336ca41
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1630 ore (147 digs)
+========================================
+Time (UTC) : 2026-12-28 22:43:58
+Block      : #982050
+Hash       : 00000000000000000001e9cba5d1db1aa34cc18af05b0d6907a07ecd77629684
+Satling    : #3256 (Slime)
+Vein       : Robo | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1640 ore (148 digs)
+========================================
+Time (UTC) : 2026-12-28 22:45:20
+Block      : #982051
+Hash       : 00000000000000000001c43680888c23ee3573fb675a664b4d8dabfad178c8fd
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1650 ore (149 digs)
+========================================
+Time (UTC) : 2026-12-28 22:46:42
+Block      : #982052
+Hash       : 0000000000000000000231401e96fdddcc3e87347037cb9f5f69047b5f29e0de
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1660 ore (150 digs)
+========================================
+Time (UTC) : 2026-12-28 22:48:04
+Block      : #982053
+Hash       : 0000000000000000000162187c869c1e57bddfce02294a0541a0b9c7deab942e
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1670 ore (151 digs)
+========================================
+Time (UTC) : 2026-12-28 22:49:25
+Block      : #982054
+Hash       : 000000000000000000023881c6d745badb9a26df66fa0e972d6cae5d9047b252
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1680 ore (152 digs)
+========================================
+Time (UTC) : 2026-12-28 22:50:47
+Block      : #982055
+Hash       : 0000000000000000000090cfe3eddcc10b12a2b0ab22b7c6f5ea56f0fc9f5f1d
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1700 ore (153 digs)
+========================================
+Time (UTC) : 2026-12-28 22:52:09
+Block      : #982056
+Hash       : 000000000000000000021da5af977b6c9fdf045032d5a6b909854c156aff238e
+Satling    : #3256 (Slime)
+Vein       : Slime | VEIN MATCH (x2)
+Calculation: base 10 x 2 = 20 ore
+Result     : +20 ore | Form: SUBMITTED
+Today Total: 1720 ore (154 digs)
+========================================
+Time (UTC) : 2026-12-28 22:53:32
+Block      : #982057
+Hash       : 000000000000000000003b0e0f5f7e87612808ea57213127d49048484c68369c
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1730 ore (155 digs)
+========================================
+Time (UTC) : 2026-12-28 22:54:53
+Block      : #982058
+Hash       : 00000000000000000000a2a703c4d9303c428b95e5d18de80367caea93e23334
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1740 ore (156 digs)
+========================================
+Time (UTC) : 2026-12-28 22:56:15
+Block      : #982059
+Hash       : 0000000000000000000087e354964185c5085ae70dd610fef4d088b533390b01
+Satling    : #3256 (Slime)
+Vein       : Crystal | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1750 ore (157 digs)
+========================================
+Time (UTC) : 2026-12-28 22:57:37
+Block      : #982060
+Hash       : 00000000000000000000aa280ebfddd9150ac6ea59afa81fb14ece0d6d953b04
+Satling    : #3256 (Slime)
+Vein       : Magma | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1760 ore (158 digs)
+========================================
+Time (UTC) : 2026-12-28 22:58:59
+Block      : #982061
+Hash       : 00000000000000000001daec543959be0d70f7fcf6875f35b00ff10db57ae94c
+Satling    : #3256 (Slime)
+Vein       : Robo | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1770 ore (159 digs)
+========================================
+Time (UTC) : 2026-12-28 23:00:21
+Block      : #982062
+Hash       : 0000000000000000000091c176a34d6e0eeb3cd32d8b242515db9b2746228ff3
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1780 ore (160 digs)
+========================================
+Time (UTC) : 2026-12-28 23:01:42
+Block      : #982063
+Hash       : 000000000000000000017d68482fe811c24a9e11a126b8c3925007fce9026a68
+Satling    : #3256 (Slime)
+Vein       : Shroom | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1790 ore (161 digs)
+========================================
+Time (UTC) : 2026-12-28 23:03:04
+Block      : #982064
+Hash       : 000000000000000000020e978152f345f1dd761fc5e1a87584f15517ca83106c
+Satling    : #3256 (Slime)
+Vein       : Shadow | NO MATCH (x1)
+Calculation: base 10 x 1 = 10 ore
+Result     : +10 ore | Form: SUBMITTED
+Today Total: 1800 ore (162 digs)
